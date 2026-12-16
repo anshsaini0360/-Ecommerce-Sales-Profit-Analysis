@@ -1,0 +1,1018 @@
+order_id,return_date,reason
+ORD-000021,2025-01-15,Wrong item delivered
+ORD-000040,2025-01-14,Wrong item delivered
+ORD-000052,2025-01-12,Wrong item delivered
+ORD-000078,2025-01-17,Not as described
+ORD-000083,2025-01-24,Wrong item delivered
+ORD-000113,2025-01-22,Damaged item
+ORD-000115,2025-01-21,Damaged item
+ORD-000203,2025-01-21,Wrong item delivered
+ORD-000217,2025-01-23,Changed mind
+ORD-000246,2025-01-31,Damaged item
+ORD-000294,2025-01-26,Damaged item
+ORD-000309,2025-01-24,Damaged item
+ORD-000314,2025-02-03,Not as described
+ORD-000315,2025-01-29,Wrong item delivered
+ORD-000339,2025-01-23,Damaged item
+ORD-000348,2025-01-30,Damaged item
+ORD-000381,2025-01-28,Wrong item delivered
+ORD-000416,2025-02-04,Damaged item
+ORD-000437,2025-02-03,Changed mind
+ORD-000462,2025-02-06,Changed mind
+ORD-000493,2025-02-13,Not as described
+ORD-000504,2025-02-09,Not as described
+ORD-000510,2025-02-13,Damaged item
+ORD-000515,2025-02-08,Not as described
+ORD-000518,2025-02-03,Changed mind
+ORD-000519,2025-02-04,Not as described
+ORD-000525,2025-02-04,Wrong item delivered
+ORD-000541,2025-02-14,Wrong item delivered
+ORD-000577,2025-02-12,Not as described
+ORD-000615,2025-02-06,Not as described
+ORD-000638,2025-02-11,Changed mind
+ORD-000650,2025-02-18,Damaged item
+ORD-000680,2025-02-10,Changed mind
+ORD-000714,2025-02-19,Damaged item
+ORD-000723,2025-02-14,Damaged item
+ORD-000724,2025-02-19,Changed mind
+ORD-000754,2025-02-20,Wrong item delivered
+ORD-000828,2025-02-21,Wrong item delivered
+ORD-000843,2025-02-26,Changed mind
+ORD-000844,2025-02-18,Changed mind
+ORD-000871,2025-02-23,Not as described
+ORD-000879,2025-02-21,Changed mind
+ORD-000899,2025-03-06,Not as described
+ORD-000926,2025-02-27,Changed mind
+ORD-000953,2025-03-06,Wrong item delivered
+ORD-000960,2025-02-24,Wrong item delivered
+ORD-001004,2025-03-02,Changed mind
+ORD-001040,2025-03-09,Wrong item delivered
+ORD-001065,2025-03-05,Damaged item
+ORD-001103,2025-03-05,Wrong item delivered
+ORD-001134,2025-03-12,Changed mind
+ORD-001136,2025-03-11,Not as described
+ORD-001185,2025-03-14,Changed mind
+ORD-001200,2025-03-08,Not as described
+ORD-001229,2025-03-10,Wrong item delivered
+ORD-001238,2025-03-09,Not as described
+ORD-001252,2025-03-10,Wrong item delivered
+ORD-001278,2025-03-19,Changed mind
+ORD-001282,2025-03-19,Wrong item delivered
+ORD-001283,2025-03-11,Changed mind
+ORD-001324,2025-03-19,Wrong item delivered
+ORD-001343,2025-03-15,Wrong item delivered
+ORD-001358,2025-03-19,Wrong item delivered
+ORD-001374,2025-03-23,Changed mind
+ORD-001420,2025-03-22,Changed mind
+ORD-001430,2025-03-17,Not as described
+ORD-001435,2025-03-20,Changed mind
+ORD-001446,2025-03-15,Not as described
+ORD-001484,2025-03-23,Not as described
+ORD-001531,2025-04-03,Wrong item delivered
+ORD-001576,2025-03-27,Changed mind
+ORD-001609,2025-04-01,Wrong item delivered
+ORD-001620,2025-03-25,Not as described
+ORD-001626,2025-04-03,Changed mind
+ORD-001644,2025-03-27,Not as described
+ORD-001709,2025-04-06,Changed mind
+ORD-001715,2025-04-09,Not as described
+ORD-001722,2025-04-04,Not as described
+ORD-001732,2025-03-31,Changed mind
+ORD-001780,2025-04-01,Wrong item delivered
+ORD-001794,2025-04-07,Not as described
+ORD-001799,2025-04-14,Wrong item delivered
+ORD-001801,2025-04-02,Not as described
+ORD-001802,2025-04-11,Wrong item delivered
+ORD-001854,2025-04-06,Changed mind
+ORD-001858,2025-04-13,Damaged item
+ORD-001881,2025-04-07,Wrong item delivered
+ORD-001961,2025-04-04,Damaged item
+ORD-001963,2025-04-13,Wrong item delivered
+ORD-001985,2025-04-17,Not as described
+ORD-002011,2025-04-10,Changed mind
+ORD-002021,2025-04-14,Not as described
+ORD-002028,2025-04-23,Changed mind
+ORD-002041,2025-04-19,Damaged item
+ORD-002106,2025-04-17,Wrong item delivered
+ORD-002144,2025-04-19,Wrong item delivered
+ORD-002145,2025-04-17,Damaged item
+ORD-002154,2025-04-16,Not as described
+ORD-002158,2025-04-23,Not as described
+ORD-002188,2025-04-21,Not as described
+ORD-002209,2025-04-24,Wrong item delivered
+ORD-002251,2025-05-02,Wrong item delivered
+ORD-002263,2025-04-25,Damaged item
+ORD-002275,2025-04-19,Not as described
+ORD-002296,2025-05-02,Changed mind
+ORD-002311,2025-05-02,Not as described
+ORD-002312,2025-05-01,Wrong item delivered
+ORD-002321,2025-05-02,Changed mind
+ORD-002331,2025-05-01,Changed mind
+ORD-002333,2025-04-26,Damaged item
+ORD-002420,2025-05-07,Damaged item
+ORD-002422,2025-04-30,Damaged item
+ORD-002427,2025-05-04,Damaged item
+ORD-002435,2025-05-03,Damaged item
+ORD-002454,2025-05-10,Changed mind
+ORD-002471,2025-05-09,Changed mind
+ORD-002479,2025-05-06,Damaged item
+ORD-002508,2025-04-30,Not as described
+ORD-002518,2025-05-04,Not as described
+ORD-002566,2025-05-03,Not as described
+ORD-002645,2025-05-09,Wrong item delivered
+ORD-002650,2025-05-06,Changed mind
+ORD-002653,2025-05-11,Damaged item
+ORD-002688,2025-05-13,Wrong item delivered
+ORD-002692,2025-05-06,Not as described
+ORD-002703,2025-05-06,Damaged item
+ORD-002742,2025-05-10,Not as described
+ORD-002782,2025-05-13,Wrong item delivered
+ORD-002843,2025-05-24,Changed mind
+ORD-002850,2025-05-21,Changed mind
+ORD-002861,2025-05-20,Wrong item delivered
+ORD-002862,2025-05-22,Not as described
+ORD-002865,2025-05-14,Wrong item delivered
+ORD-002882,2025-05-16,Changed mind
+ORD-002894,2025-05-23,Damaged item
+ORD-002943,2025-05-18,Not as described
+ORD-002948,2025-05-27,Changed mind
+ORD-002961,2025-05-17,Damaged item
+ORD-002992,2025-05-25,Changed mind
+ORD-003035,2025-05-19,Changed mind
+ORD-003120,2025-06-04,Not as described
+ORD-003174,2025-06-06,Changed mind
+ORD-003193,2025-05-27,Wrong item delivered
+ORD-003222,2025-06-02,Damaged item
+ORD-003225,2025-06-02,Not as described
+ORD-003228,2025-05-31,Wrong item delivered
+ORD-003248,2025-06-02,Not as described
+ORD-003304,2025-05-29,Damaged item
+ORD-003307,2025-06-01,Damaged item
+ORD-003340,2025-06-11,Not as described
+ORD-003361,2025-06-07,Wrong item delivered
+ORD-003365,2025-06-04,Not as described
+ORD-003391,2025-06-08,Wrong item delivered
+ORD-003420,2025-06-17,Wrong item delivered
+ORD-003431,2025-06-10,Damaged item
+ORD-003452,2025-06-11,Not as described
+ORD-003462,2025-06-10,Wrong item delivered
+ORD-003495,2025-06-11,Damaged item
+ORD-003527,2025-06-16,Not as described
+ORD-003550,2025-06-10,Wrong item delivered
+ORD-003583,2025-06-20,Damaged item
+ORD-003612,2025-06-14,Damaged item
+ORD-003616,2025-06-13,Wrong item delivered
+ORD-003633,2025-06-25,Not as described
+ORD-003754,2025-06-17,Damaged item
+ORD-003776,2025-06-27,Changed mind
+ORD-003810,2025-06-24,Changed mind
+ORD-003832,2025-06-20,Damaged item
+ORD-003855,2025-06-22,Damaged item
+ORD-003889,2025-06-29,Changed mind
+ORD-003937,2025-07-02,Not as described
+ORD-003939,2025-06-28,Not as described
+ORD-003942,2025-07-03,Changed mind
+ORD-003980,2025-06-29,Damaged item
+ORD-004052,2025-06-29,Changed mind
+ORD-004072,2025-06-30,Not as described
+ORD-004098,2025-07-11,Damaged item
+ORD-004108,2025-07-03,Changed mind
+ORD-004113,2025-07-07,Changed mind
+ORD-004129,2025-07-11,Not as described
+ORD-004176,2025-07-04,Changed mind
+ORD-004195,2025-07-06,Damaged item
+ORD-004197,2025-07-09,Not as described
+ORD-004208,2025-07-12,Wrong item delivered
+ORD-004226,2025-07-04,Damaged item
+ORD-004242,2025-07-09,Changed mind
+ORD-004245,2025-07-12,Not as described
+ORD-004253,2025-07-14,Damaged item
+ORD-004309,2025-07-13,Wrong item delivered
+ORD-004317,2025-07-06,Damaged item
+ORD-004339,2025-07-11,Wrong item delivered
+ORD-004352,2025-07-16,Changed mind
+ORD-004363,2025-07-21,Not as described
+ORD-004391,2025-07-13,Not as described
+ORD-004421,2025-07-18,Changed mind
+ORD-004482,2025-07-19,Damaged item
+ORD-004491,2025-07-22,Changed mind
+ORD-004507,2025-07-18,Not as described
+ORD-004512,2025-07-27,Not as described
+ORD-004513,2025-07-20,Not as described
+ORD-004526,2025-07-19,Damaged item
+ORD-004530,2025-07-16,Changed mind
+ORD-004555,2025-07-23,Not as described
+ORD-004558,2025-07-26,Changed mind
+ORD-004570,2025-07-16,Changed mind
+ORD-004613,2025-07-23,Damaged item
+ORD-004620,2025-07-28,Changed mind
+ORD-004676,2025-07-24,Not as described
+ORD-004693,2025-07-28,Damaged item
+ORD-004695,2025-07-25,Wrong item delivered
+ORD-004729,2025-07-29,Wrong item delivered
+ORD-004758,2025-07-31,Damaged item
+ORD-004788,2025-08-02,Not as described
+ORD-004827,2025-08-07,Wrong item delivered
+ORD-004877,2025-07-29,Wrong item delivered
+ORD-004929,2025-07-31,Wrong item delivered
+ORD-004941,2025-08-10,Not as described
+ORD-004983,2025-08-02,Not as described
+ORD-005040,2025-08-09,Not as described
+ORD-005053,2025-08-09,Damaged item
+ORD-005101,2025-08-05,Wrong item delivered
+ORD-005113,2025-08-08,Not as described
+ORD-005149,2025-08-15,Not as described
+ORD-005159,2025-08-15,Changed mind
+ORD-005160,2025-08-13,Wrong item delivered
+ORD-005197,2025-08-09,Damaged item
+ORD-005223,2025-08-11,Damaged item
+ORD-005269,2025-08-15,Changed mind
+ORD-005285,2025-08-16,Damaged item
+ORD-005296,2025-08-15,Changed mind
+ORD-005322,2025-08-09,Damaged item
+ORD-005336,2025-08-16,Changed mind
+ORD-005344,2025-08-09,Wrong item delivered
+ORD-005348,2025-08-18,Damaged item
+ORD-005370,2025-08-26,Changed mind
+ORD-005387,2025-08-19,Damaged item
+ORD-005412,2025-08-22,Wrong item delivered
+ORD-005516,2025-08-26,Changed mind
+ORD-005518,2025-08-29,Wrong item delivered
+ORD-005519,2025-08-21,Wrong item delivered
+ORD-005526,2025-08-21,Wrong item delivered
+ORD-005546,2025-08-21,Not as described
+ORD-005547,2025-08-28,Damaged item
+ORD-005552,2025-08-26,Wrong item delivered
+ORD-005556,2025-08-24,Changed mind
+ORD-005570,2025-08-29,Changed mind
+ORD-005584,2025-08-18,Not as described
+ORD-005585,2025-08-22,Not as described
+ORD-005610,2025-08-26,Wrong item delivered
+ORD-005612,2025-08-31,Not as described
+ORD-005657,2025-09-01,Damaged item
+ORD-005680,2025-09-02,Wrong item delivered
+ORD-005727,2025-08-28,Wrong item delivered
+ORD-005733,2025-08-31,Damaged item
+ORD-005742,2025-08-31,Damaged item
+ORD-005743,2025-08-27,Damaged item
+ORD-005757,2025-09-06,Damaged item
+ORD-005776,2025-09-04,Changed mind
+ORD-005791,2025-09-04,Changed mind
+ORD-005793,2025-09-07,Not as described
+ORD-005801,2025-08-30,Damaged item
+ORD-005812,2025-09-02,Changed mind
+ORD-005814,2025-08-30,Not as described
+ORD-005816,2025-09-03,Not as described
+ORD-005819,2025-09-06,Changed mind
+ORD-005821,2025-09-09,Wrong item delivered
+ORD-005893,2025-09-11,Changed mind
+ORD-005920,2025-09-09,Wrong item delivered
+ORD-005964,2025-09-06,Damaged item
+ORD-005970,2025-08-30,Damaged item
+ORD-005987,2025-09-07,Wrong item delivered
+ORD-006008,2025-09-12,Not as described
+ORD-006009,2025-09-12,Changed mind
+ORD-006064,2025-09-07,Damaged item
+ORD-006071,2025-09-12,Not as described
+ORD-006096,2025-09-10,Wrong item delivered
+ORD-006097,2025-09-17,Changed mind
+ORD-006119,2025-09-14,Not as described
+ORD-006151,2025-09-13,Damaged item
+ORD-006177,2025-09-21,Changed mind
+ORD-006273,2025-09-13,Not as described
+ORD-006321,2025-09-27,Not as described
+ORD-006323,2025-09-24,Damaged item
+ORD-006333,2025-09-16,Changed mind
+ORD-006335,2025-09-17,Wrong item delivered
+ORD-006339,2025-09-25,Wrong item delivered
+ORD-006348,2025-09-27,Wrong item delivered
+ORD-006424,2025-09-16,Wrong item delivered
+ORD-006473,2025-10-03,Damaged item
+ORD-006487,2025-09-27,Damaged item
+ORD-006497,2025-09-30,Damaged item
+ORD-006511,2025-09-26,Damaged item
+ORD-006513,2025-09-29,Wrong item delivered
+ORD-006528,2025-09-21,Wrong item delivered
+ORD-006545,2025-10-01,Changed mind
+ORD-006557,2025-09-27,Not as described
+ORD-006578,2025-10-03,Wrong item delivered
+ORD-006632,2025-10-03,Changed mind
+ORD-006710,2025-09-29,Changed mind
+ORD-006733,2025-09-30,Wrong item delivered
+ORD-006758,2025-10-03,Not as described
+ORD-006803,2025-10-09,Damaged item
+ORD-006804,2025-10-02,Damaged item
+ORD-006843,2025-10-07,Damaged item
+ORD-006903,2025-10-12,Damaged item
+ORD-006930,2025-10-04,Changed mind
+ORD-006931,2025-10-13,Not as described
+ORD-006932,2025-10-12,Changed mind
+ORD-006934,2025-10-08,Wrong item delivered
+ORD-006936,2025-10-02,Not as described
+ORD-006980,2025-10-05,Wrong item delivered
+ORD-006986,2025-10-10,Not as described
+ORD-007035,2025-10-17,Not as described
+ORD-007066,2025-10-12,Damaged item
+ORD-007070,2025-10-21,Damaged item
+ORD-007082,2025-10-16,Damaged item
+ORD-007086,2025-10-21,Changed mind
+ORD-007137,2025-10-12,Changed mind
+ORD-007153,2025-10-17,Not as described
+ORD-007159,2025-10-19,Wrong item delivered
+ORD-007180,2025-10-10,Wrong item delivered
+ORD-007238,2025-10-26,Not as described
+ORD-007279,2025-10-16,Not as described
+ORD-007313,2025-10-21,Not as described
+ORD-007336,2025-10-17,Damaged item
+ORD-007338,2025-10-18,Damaged item
+ORD-007349,2025-10-23,Changed mind
+ORD-007356,2025-10-19,Damaged item
+ORD-007409,2025-10-22,Not as described
+ORD-007424,2025-10-25,Wrong item delivered
+ORD-007472,2025-11-02,Changed mind
+ORD-007508,2025-11-02,Wrong item delivered
+ORD-007557,2025-10-26,Changed mind
+ORD-007563,2025-10-21,Not as described
+ORD-007575,2025-11-01,Damaged item
+ORD-007608,2025-11-04,Wrong item delivered
+ORD-007611,2025-10-23,Damaged item
+ORD-007635,2025-11-03,Wrong item delivered
+ORD-007648,2025-11-03,Changed mind
+ORD-007655,2025-11-05,Not as described
+ORD-007669,2025-11-05,Not as described
+ORD-007673,2025-11-06,Not as described
+ORD-007685,2025-11-08,Wrong item delivered
+ORD-007695,2025-11-07,Wrong item delivered
+ORD-007716,2025-11-01,Wrong item delivered
+ORD-007742,2025-10-29,Wrong item delivered
+ORD-007767,2025-10-31,Changed mind
+ORD-007812,2025-11-01,Changed mind
+ORD-007863,2025-11-05,Not as described
+ORD-007864,2025-11-05,Wrong item delivered
+ORD-007890,2025-11-07,Not as described
+ORD-007900,2025-11-10,Wrong item delivered
+ORD-007938,2025-11-05,Wrong item delivered
+ORD-007946,2025-11-12,Damaged item
+ORD-007974,2025-11-14,Damaged item
+ORD-007991,2025-11-07,Changed mind
+ORD-008003,2025-11-14,Changed mind
+ORD-008022,2025-11-08,Not as described
+ORD-008040,2025-11-07,Not as described
+ORD-008042,2025-11-13,Changed mind
+ORD-008063,2025-11-19,Wrong item delivered
+ORD-008081,2025-11-05,Changed mind
+ORD-008092,2025-11-17,Wrong item delivered
+ORD-008093,2025-11-21,Not as described
+ORD-008104,2025-11-21,Damaged item
+ORD-008117,2025-11-14,Damaged item
+ORD-008142,2025-11-13,Changed mind
+ORD-008168,2025-11-17,Wrong item delivered
+ORD-008226,2025-11-11,Not as described
+ORD-008322,2025-11-27,Wrong item delivered
+ORD-008327,2025-11-11,Wrong item delivered
+ORD-008332,2025-11-17,Not as described
+ORD-008345,2025-11-25,Not as described
+ORD-008357,2025-11-11,Damaged item
+ORD-008415,2025-11-16,Damaged item
+ORD-008430,2025-11-28,Not as described
+ORD-008449,2025-11-24,Changed mind
+ORD-008466,2025-11-19,Not as described
+ORD-008477,2025-11-16,Wrong item delivered
+ORD-008492,2025-11-24,Wrong item delivered
+ORD-008516,2025-11-24,Damaged item
+ORD-008534,2025-11-24,Not as described
+ORD-008536,2025-11-22,Not as described
+ORD-008591,2025-11-28,Changed mind
+ORD-008600,2025-11-27,Wrong item delivered
+ORD-008611,2025-12-01,Wrong item delivered
+ORD-008619,2025-12-02,Wrong item delivered
+ORD-008715,2025-11-22,Not as described
+ORD-008717,2025-11-30,Damaged item
+ORD-008793,2025-12-06,Not as described
+ORD-008796,2025-11-22,Not as described
+ORD-008797,2025-11-24,Not as described
+ORD-008798,2025-12-04,Damaged item
+ORD-008803,2025-12-03,Changed mind
+ORD-008812,2025-12-02,Wrong item delivered
+ORD-008823,2025-11-25,Wrong item delivered
+ORD-008826,2025-11-27,Not as described
+ORD-008831,2025-11-26,Changed mind
+ORD-008843,2025-11-30,Wrong item delivered
+ORD-008878,2025-12-07,Changed mind
+ORD-008899,2025-12-02,Wrong item delivered
+ORD-008906,2025-12-02,Not as described
+ORD-008929,2025-11-29,Not as described
+ORD-008933,2025-11-28,Changed mind
+ORD-008938,2025-12-07,Wrong item delivered
+ORD-009023,2025-12-02,Wrong item delivered
+ORD-009042,2025-12-09,Damaged item
+ORD-009061,2025-12-08,Damaged item
+ORD-009068,2025-12-07,Not as described
+ORD-009078,2025-12-08,Damaged item
+ORD-009082,2025-12-11,Damaged item
+ORD-009088,2025-12-03,Damaged item
+ORD-009135,2025-12-11,Damaged item
+ORD-009148,2025-12-16,Changed mind
+ORD-009152,2025-12-12,Changed mind
+ORD-009195,2025-12-05,Damaged item
+ORD-009198,2025-12-17,Wrong item delivered
+ORD-009250,2025-12-08,Changed mind
+ORD-009255,2025-12-18,Changed mind
+ORD-009271,2025-12-13,Not as described
+ORD-009286,2025-12-15,Damaged item
+ORD-009299,2025-12-11,Not as described
+ORD-009311,2025-12-16,Wrong item delivered
+ORD-009333,2025-12-12,Not as described
+ORD-009341,2025-12-08,Changed mind
+ORD-009363,2025-12-17,Not as described
+ORD-009389,2025-12-19,Damaged item
+ORD-009425,2025-12-18,Changed mind
+ORD-009451,2025-12-16,Wrong item delivered
+ORD-009466,2025-12-18,Changed mind
+ORD-009469,2025-12-20,Changed mind
+ORD-009513,2025-12-20,Wrong item delivered
+ORD-009518,2025-12-15,Wrong item delivered
+ORD-009519,2025-12-16,Damaged item
+ORD-009534,2025-12-24,Not as described
+ORD-009558,2025-12-21,Changed mind
+ORD-009559,2025-12-13,Changed mind
+ORD-009580,2025-12-20,Not as described
+ORD-009683,2025-12-22,Changed mind
+ORD-009686,2025-12-24,Damaged item
+ORD-009716,2025-12-27,Changed mind
+ORD-009722,2025-12-26,Wrong item delivered
+ORD-009729,2025-12-24,Changed mind
+ORD-009775,2025-12-21,Damaged item
+ORD-009779,2025-12-23,Damaged item
+ORD-009798,2025-12-22,Damaged item
+ORD-009817,2025-12-23,Not as described
+ORD-009820,2025-12-26,Wrong item delivered
+ORD-009869,2025-12-23,Changed mind
+ORD-009879,2025-12-29,Changed mind
+ORD-009925,2026-01-01,Changed mind
+ORD-009952,2025-12-24,Not as described
+ORD-009991,2025-12-30,Changed mind
+ORD-010006,2026-01-03,Damaged item
+ORD-010012,2025-12-29,Not as described
+ORD-010079,2026-01-05,Changed mind
+ORD-010087,2025-12-30,Changed mind
+ORD-010097,2025-12-27,Damaged item
+ORD-010102,2026-01-03,Not as described
+ORD-010134,2026-01-02,Not as described
+ORD-010137,2025-12-26,Changed mind
+ORD-010306,2026-01-06,Wrong item delivered
+ORD-010309,2026-01-06,Not as described
+ORD-010362,2025-12-31,Changed mind
+ORD-010374,2026-01-12,Changed mind
+ORD-010425,2026-01-04,Wrong item delivered
+ORD-010452,2026-01-06,Changed mind
+ORD-010461,2026-01-01,Wrong item delivered
+ORD-010551,2026-01-18,Wrong item delivered
+ORD-010552,2026-01-06,Not as described
+ORD-010590,2026-01-16,Wrong item delivered
+ORD-010621,2026-01-17,Wrong item delivered
+ORD-010656,2026-01-16,Wrong item delivered
+ORD-010657,2026-01-13,Wrong item delivered
+ORD-010669,2026-01-10,Not as described
+ORD-010718,2026-01-20,Damaged item
+ORD-010743,2026-01-20,Changed mind
+ORD-010750,2026-01-16,Not as described
+ORD-010830,2026-01-21,Changed mind
+ORD-010938,2026-01-22,Wrong item delivered
+ORD-010969,2026-01-20,Damaged item
+ORD-010987,2026-01-30,Damaged item
+ORD-010996,2026-01-20,Not as described
+ORD-011001,2026-01-19,Not as described
+ORD-011071,2026-01-26,Changed mind
+ORD-011090,2026-01-23,Damaged item
+ORD-011103,2026-01-27,Wrong item delivered
+ORD-011110,2026-01-31,Not as described
+ORD-011120,2026-01-25,Not as described
+ORD-011145,2026-01-27,Changed mind
+ORD-011152,2026-01-29,Damaged item
+ORD-011162,2026-01-29,Damaged item
+ORD-011172,2026-02-01,Changed mind
+ORD-011221,2026-01-31,Damaged item
+ORD-011222,2026-01-28,Changed mind
+ORD-011226,2026-01-27,Not as described
+ORD-011233,2026-02-07,Damaged item
+ORD-011254,2026-02-03,Not as described
+ORD-011356,2026-02-08,Damaged item
+ORD-011382,2026-02-04,Wrong item delivered
+ORD-011383,2026-02-11,Wrong item delivered
+ORD-011405,2026-02-11,Wrong item delivered
+ORD-011442,2026-02-08,Wrong item delivered
+ORD-011454,2026-02-10,Wrong item delivered
+ORD-011471,2026-02-05,Damaged item
+ORD-011536,2026-02-09,Damaged item
+ORD-011546,2026-02-05,Not as described
+ORD-011577,2026-02-08,Damaged item
+ORD-011616,2026-02-18,Not as described
+ORD-011619,2026-02-07,Wrong item delivered
+ORD-011662,2026-02-18,Not as described
+ORD-011714,2026-02-16,Damaged item
+ORD-011715,2026-02-14,Not as described
+ORD-011719,2026-02-20,Damaged item
+ORD-011748,2026-02-17,Not as described
+ORD-011772,2026-02-15,Changed mind
+ORD-011824,2026-02-12,Wrong item delivered
+ORD-011843,2026-02-16,Not as described
+ORD-011856,2026-02-22,Damaged item
+ORD-011873,2026-02-17,Changed mind
+ORD-011911,2026-02-14,Changed mind
+ORD-012010,2026-02-14,Damaged item
+ORD-012022,2026-02-22,Changed mind
+ORD-012029,2026-02-27,Damaged item
+ORD-012041,2026-02-27,Changed mind
+ORD-012069,2026-02-21,Damaged item
+ORD-012071,2026-03-01,Wrong item delivered
+ORD-012074,2026-02-27,Not as described
+ORD-012081,2026-02-27,Not as described
+ORD-012114,2026-02-22,Changed mind
+ORD-012125,2026-02-26,Not as described
+ORD-012132,2026-03-04,Damaged item
+ORD-012148,2026-02-28,Changed mind
+ORD-012188,2026-03-06,Wrong item delivered
+ORD-012202,2026-03-07,Not as described
+ORD-012233,2026-02-26,Damaged item
+ORD-012247,2026-02-25,Damaged item
+ORD-012263,2026-03-04,Not as described
+ORD-012273,2026-02-25,Damaged item
+ORD-012298,2026-03-07,Damaged item
+ORD-012311,2026-03-09,Changed mind
+ORD-012333,2026-03-01,Not as described
+ORD-012356,2026-03-08,Not as described
+ORD-012362,2026-03-08,Not as described
+ORD-012363,2026-03-11,Wrong item delivered
+ORD-012381,2026-03-13,Changed mind
+ORD-012387,2026-03-09,Damaged item
+ORD-012436,2026-03-11,Damaged item
+ORD-012452,2026-03-06,Wrong item delivered
+ORD-012472,2026-03-10,Changed mind
+ORD-012482,2026-03-06,Damaged item
+ORD-012496,2026-03-13,Changed mind
+ORD-012502,2026-03-06,Not as described
+ORD-012508,2026-03-07,Not as described
+ORD-012528,2026-03-09,Changed mind
+ORD-012538,2026-03-11,Not as described
+ORD-012595,2026-03-14,Not as described
+ORD-012609,2026-03-18,Damaged item
+ORD-012613,2026-03-16,Wrong item delivered
+ORD-012693,2026-03-17,Wrong item delivered
+ORD-012712,2026-03-17,Not as described
+ORD-012725,2026-03-13,Wrong item delivered
+ORD-012728,2026-03-15,Damaged item
+ORD-012742,2026-03-13,Damaged item
+ORD-012743,2026-03-13,Not as described
+ORD-012803,2026-03-15,Wrong item delivered
+ORD-012860,2026-03-15,Changed mind
+ORD-012862,2026-03-23,Not as described
+ORD-012869,2026-03-27,Changed mind
+ORD-012898,2026-03-18,Not as described
+ORD-012927,2026-03-24,Damaged item
+ORD-012962,2026-03-18,Damaged item
+ORD-012984,2026-03-29,Wrong item delivered
+ORD-012987,2026-03-28,Changed mind
+ORD-013071,2026-03-20,Damaged item
+ORD-013099,2026-03-23,Wrong item delivered
+ORD-013104,2026-03-29,Damaged item
+ORD-013122,2026-03-25,Wrong item delivered
+ORD-013166,2026-03-29,Wrong item delivered
+ORD-013171,2026-04-01,Damaged item
+ORD-013173,2026-03-30,Damaged item
+ORD-013251,2026-03-29,Wrong item delivered
+ORD-013265,2026-04-03,Changed mind
+ORD-013286,2026-04-04,Wrong item delivered
+ORD-013291,2026-04-05,Wrong item delivered
+ORD-013315,2026-04-01,Wrong item delivered
+ORD-013320,2026-04-02,Changed mind
+ORD-013334,2026-03-31,Damaged item
+ORD-013363,2026-04-04,Wrong item delivered
+ORD-013390,2026-04-04,Damaged item
+ORD-013446,2026-04-01,Not as described
+ORD-013481,2026-04-03,Damaged item
+ORD-013488,2026-04-01,Wrong item delivered
+ORD-013491,2026-04-09,Damaged item
+ORD-013536,2026-04-05,Not as described
+ORD-013567,2026-04-10,Damaged item
+ORD-013576,2026-04-04,Wrong item delivered
+ORD-013605,2026-04-04,Wrong item delivered
+ORD-013619,2026-04-14,Not as described
+ORD-013626,2026-04-06,Changed mind
+ORD-013633,2026-04-11,Wrong item delivered
+ORD-013705,2026-04-06,Damaged item
+ORD-013714,2026-04-05,Wrong item delivered
+ORD-013764,2026-04-09,Damaged item
+ORD-013777,2026-04-09,Damaged item
+ORD-013805,2026-04-11,Not as described
+ORD-013810,2026-04-11,Not as described
+ORD-013855,2026-04-15,Not as described
+ORD-013881,2026-04-12,Changed mind
+ORD-013918,2026-04-21,Wrong item delivered
+ORD-013981,2026-04-20,Damaged item
+ORD-014033,2026-04-24,Wrong item delivered
+ORD-014086,2026-04-14,Not as described
+ORD-014104,2026-04-21,Not as described
+ORD-014150,2026-04-29,Not as described
+ORD-014158,2026-04-29,Changed mind
+ORD-014159,2026-04-24,Wrong item delivered
+ORD-014210,2026-04-23,Damaged item
+ORD-014214,2026-04-22,Changed mind
+ORD-014253,2026-04-27,Damaged item
+ORD-014254,2026-04-29,Wrong item delivered
+ORD-014259,2026-04-26,Not as described
+ORD-014300,2026-04-25,Not as described
+ORD-014337,2026-05-01,Not as described
+ORD-014359,2026-04-24,Wrong item delivered
+ORD-014395,2026-04-23,Not as described
+ORD-014400,2026-04-27,Wrong item delivered
+ORD-014406,2026-05-03,Changed mind
+ORD-014416,2026-05-06,Damaged item
+ORD-014433,2026-04-30,Damaged item
+ORD-014436,2026-05-04,Changed mind
+ORD-014441,2026-05-01,Changed mind
+ORD-014461,2026-05-01,Wrong item delivered
+ORD-014485,2026-05-01,Wrong item delivered
+ORD-014596,2026-05-10,Not as described
+ORD-014605,2026-05-10,Wrong item delivered
+ORD-014648,2026-05-14,Damaged item
+ORD-014649,2026-05-01,Changed mind
+ORD-014650,2026-05-02,Wrong item delivered
+ORD-014658,2026-05-12,Not as described
+ORD-014710,2026-05-10,Wrong item delivered
+ORD-014763,2026-05-15,Damaged item
+ORD-014790,2026-05-17,Not as described
+ORD-014831,2026-05-13,Changed mind
+ORD-014834,2026-05-16,Not as described
+ORD-014842,2026-05-07,Damaged item
+ORD-014848,2026-05-14,Damaged item
+ORD-014882,2026-05-07,Changed mind
+ORD-014897,2026-05-16,Changed mind
+ORD-014908,2026-05-18,Wrong item delivered
+ORD-014950,2026-05-21,Not as described
+ORD-014979,2026-05-18,Wrong item delivered
+ORD-015032,2026-05-13,Wrong item delivered
+ORD-015072,2026-05-17,Damaged item
+ORD-015085,2026-05-23,Damaged item
+ORD-015087,2026-05-17,Wrong item delivered
+ORD-015119,2026-05-12,Not as described
+ORD-015147,2026-05-20,Changed mind
+ORD-015179,2026-05-22,Not as described
+ORD-015208,2026-05-19,Changed mind
+ORD-015213,2026-05-26,Damaged item
+ORD-015255,2026-05-29,Damaged item
+ORD-015299,2026-05-21,Damaged item
+ORD-015335,2026-05-30,Wrong item delivered
+ORD-015384,2026-05-23,Damaged item
+ORD-015408,2026-05-26,Damaged item
+ORD-015442,2026-05-26,Changed mind
+ORD-015445,2026-05-22,Damaged item
+ORD-015459,2026-06-01,Not as described
+ORD-015471,2026-05-22,Not as described
+ORD-015482,2026-06-01,Changed mind
+ORD-015571,2026-06-04,Changed mind
+ORD-015609,2026-06-04,Damaged item
+ORD-015707,2026-06-01,Not as described
+ORD-015728,2026-05-29,Damaged item
+ORD-015757,2026-06-04,Wrong item delivered
+ORD-015763,2026-06-07,Wrong item delivered
+ORD-015798,2026-06-11,Not as described
+ORD-015814,2026-06-07,Wrong item delivered
+ORD-015834,2026-06-07,Damaged item
+ORD-015897,2026-06-08,Changed mind
+ORD-015930,2026-06-03,Damaged item
+ORD-015943,2026-06-08,Not as described
+ORD-015980,2026-06-05,Changed mind
+ORD-015992,2026-06-09,Wrong item delivered
+ORD-015996,2026-06-10,Changed mind
+ORD-016012,2026-06-05,Changed mind
+ORD-016016,2026-06-13,Wrong item delivered
+ORD-016097,2026-06-12,Not as described
+ORD-016106,2026-06-08,Changed mind
+ORD-016175,2026-06-07,Wrong item delivered
+ORD-016206,2026-06-11,Wrong item delivered
+ORD-016239,2026-06-16,Wrong item delivered
+ORD-016248,2026-06-18,Wrong item delivered
+ORD-016253,2026-06-18,Not as described
+ORD-016267,2026-06-19,Not as described
+ORD-016327,2026-06-18,Wrong item delivered
+ORD-016391,2026-06-16,Not as described
+ORD-016403,2026-06-23,Wrong item delivered
+ORD-016414,2026-06-19,Changed mind
+ORD-016426,2026-06-19,Not as described
+ORD-016432,2026-06-20,Not as described
+ORD-016452,2026-06-26,Damaged item
+ORD-016453,2026-06-18,Damaged item
+ORD-016469,2026-06-14,Wrong item delivered
+ORD-016479,2026-06-17,Wrong item delivered
+ORD-016508,2026-06-25,Changed mind
+ORD-016514,2026-06-25,Changed mind
+ORD-016556,2026-06-20,Wrong item delivered
+ORD-016564,2026-06-28,Not as described
+ORD-016599,2026-06-22,Not as described
+ORD-016601,2026-06-18,Damaged item
+ORD-016626,2026-06-21,Damaged item
+ORD-016649,2026-06-30,Changed mind
+ORD-016678,2026-06-25,Wrong item delivered
+ORD-016698,2026-06-20,Damaged item
+ORD-016719,2026-07-01,Changed mind
+ORD-016737,2026-06-18,Wrong item delivered
+ORD-016803,2026-06-27,Damaged item
+ORD-016814,2026-07-01,Changed mind
+ORD-016868,2026-07-06,Wrong item delivered
+ORD-016875,2026-07-04,Damaged item
+ORD-016891,2026-06-25,Damaged item
+ORD-016896,2026-07-01,Wrong item delivered
+ORD-016919,2026-07-08,Damaged item
+ORD-016924,2026-07-01,Wrong item delivered
+ORD-016925,2026-07-06,Wrong item delivered
+ORD-016936,2026-06-28,Wrong item delivered
+ORD-016987,2026-06-30,Damaged item
+ORD-017004,2026-06-30,Damaged item
+ORD-017021,2026-07-08,Not as described
+ORD-017057,2026-07-08,Not as described
+ORD-017059,2026-07-05,Changed mind
+ORD-017069,2026-07-01,Not as described
+ORD-017109,2026-07-10,Wrong item delivered
+ORD-017112,2026-07-11,Not as described
+ORD-017140,2026-07-13,Damaged item
+ORD-017202,2026-07-06,Damaged item
+ORD-017216,2026-07-09,Not as described
+ORD-017255,2026-07-08,Wrong item delivered
+ORD-017347,2026-07-06,Not as described
+ORD-017364,2026-07-08,Wrong item delivered
+ORD-017383,2026-07-13,Changed mind
+ORD-017385,2026-07-14,Damaged item
+ORD-017398,2026-07-15,Wrong item delivered
+ORD-017400,2026-07-12,Not as described
+ORD-017410,2026-07-15,Damaged item
+ORD-017430,2026-07-08,Wrong item delivered
+ORD-017484,2026-07-17,Changed mind
+ORD-017487,2026-07-09,Not as described
+ORD-017493,2026-07-19,Not as described
+ORD-017513,2026-07-10,Damaged item
+ORD-017520,2026-07-19,Wrong item delivered
+ORD-017541,2026-07-15,Changed mind
+ORD-017553,2026-07-18,Not as described
+ORD-017555,2026-07-20,Not as described
+ORD-017560,2026-07-16,Damaged item
+ORD-017602,2026-07-16,Not as described
+ORD-017621,2026-07-19,Damaged item
+ORD-017652,2026-07-21,Damaged item
+ORD-017660,2026-07-25,Wrong item delivered
+ORD-017662,2026-07-17,Wrong item delivered
+ORD-017716,2026-07-28,Changed mind
+ORD-017722,2026-07-25,Changed mind
+ORD-017740,2026-07-25,Damaged item
+ORD-017757,2026-07-29,Changed mind
+ORD-017772,2026-07-21,Damaged item
+ORD-017789,2026-07-31,Wrong item delivered
+ORD-017809,2026-07-27,Wrong item delivered
+ORD-017825,2026-07-24,Changed mind
+ORD-017837,2026-07-26,Damaged item
+ORD-017878,2026-07-24,Wrong item delivered
+ORD-017884,2026-07-30,Changed mind
+ORD-017936,2026-07-25,Damaged item
+ORD-017941,2026-08-02,Wrong item delivered
+ORD-017960,2026-07-28,Damaged item
+ORD-017966,2026-08-02,Not as described
+ORD-018000,2026-07-23,Wrong item delivered
+ORD-018088,2026-08-01,Not as described
+ORD-018130,2026-08-04,Damaged item
+ORD-018154,2026-07-29,Changed mind
+ORD-018182,2026-07-28,Wrong item delivered
+ORD-018187,2026-08-02,Damaged item
+ORD-018195,2026-08-05,Damaged item
+ORD-018238,2026-08-08,Damaged item
+ORD-018261,2026-08-01,Changed mind
+ORD-018311,2026-08-10,Not as described
+ORD-018315,2026-08-02,Damaged item
+ORD-018346,2026-07-31,Wrong item delivered
+ORD-018378,2026-08-09,Not as described
+ORD-018393,2026-08-02,Changed mind
+ORD-018403,2026-08-03,Not as described
+ORD-018446,2026-08-14,Wrong item delivered
+ORD-018451,2026-08-11,Changed mind
+ORD-018455,2026-08-06,Changed mind
+ORD-018462,2026-08-06,Not as described
+ORD-018467,2026-08-12,Changed mind
+ORD-018495,2026-08-17,Not as described
+ORD-018500,2026-08-10,Not as described
+ORD-018519,2026-08-07,Not as described
+ORD-018520,2026-08-07,Not as described
+ORD-018577,2026-08-15,Changed mind
+ORD-018582,2026-08-17,Changed mind
+ORD-018636,2026-08-13,Changed mind
+ORD-018647,2026-08-14,Damaged item
+ORD-018663,2026-08-09,Damaged item
+ORD-018694,2026-08-16,Wrong item delivered
+ORD-018705,2026-08-14,Not as described
+ORD-018721,2026-08-14,Changed mind
+ORD-018748,2026-08-23,Changed mind
+ORD-018757,2026-08-23,Not as described
+ORD-018781,2026-08-15,Damaged item
+ORD-018874,2026-08-20,Not as described
+ORD-018957,2026-08-18,Wrong item delivered
+ORD-018964,2026-08-25,Damaged item
+ORD-019082,2026-08-29,Wrong item delivered
+ORD-019095,2026-08-28,Not as described
+ORD-019106,2026-08-23,Changed mind
+ORD-019126,2026-08-27,Wrong item delivered
+ORD-019138,2026-08-31,Damaged item
+ORD-019154,2026-08-21,Not as described
+ORD-019158,2026-08-30,Wrong item delivered
+ORD-019189,2026-08-29,Changed mind
+ORD-019234,2026-08-25,Changed mind
+ORD-019236,2026-08-23,Wrong item delivered
+ORD-019263,2026-08-24,Not as described
+ORD-019288,2026-09-04,Damaged item
+ORD-019298,2026-08-26,Changed mind
+ORD-019306,2026-08-19,Changed mind
+ORD-019321,2026-08-26,Not as described
+ORD-019324,2026-08-26,Damaged item
+ORD-019333,2026-09-02,Damaged item
+ORD-019371,2026-09-03,Damaged item
+ORD-019381,2026-08-31,Changed mind
+ORD-019383,2026-08-29,Damaged item
+ORD-019389,2026-09-01,Not as described
+ORD-019428,2026-08-29,Damaged item
+ORD-019435,2026-08-23,Wrong item delivered
+ORD-019456,2026-09-02,Damaged item
+ORD-019484,2026-09-05,Damaged item
+ORD-019509,2026-09-01,Damaged item
+ORD-019534,2026-09-09,Changed mind
+ORD-019538,2026-09-10,Wrong item delivered
+ORD-019554,2026-09-06,Wrong item delivered
+ORD-019568,2026-09-08,Damaged item
+ORD-019606,2026-09-05,Damaged item
+ORD-019630,2026-09-01,Changed mind
+ORD-019670,2026-09-10,Changed mind
+ORD-019714,2026-09-01,Not as described
+ORD-019731,2026-09-11,Wrong item delivered
+ORD-019762,2026-09-10,Wrong item delivered
+ORD-019789,2026-09-16,Wrong item delivered
+ORD-019900,2026-09-12,Not as described
+ORD-019906,2026-09-17,Damaged item
+ORD-019925,2026-09-17,Wrong item delivered
+ORD-019930,2026-09-05,Changed mind
+ORD-019941,2026-09-12,Wrong item delivered
+ORD-019978,2026-09-16,Wrong item delivered
+ORD-019988,2026-09-21,Wrong item delivered
+ORD-019999,2026-09-11,Wrong item delivered
+ORD-020120,2026-09-22,Changed mind
+ORD-020121,2026-09-19,Wrong item delivered
+ORD-020143,2026-09-16,Wrong item delivered
+ORD-020145,2026-09-16,Wrong item delivered
+ORD-020148,2026-09-14,Wrong item delivered
+ORD-020186,2026-09-16,Not as described
+ORD-020212,2026-09-15,Damaged item
+ORD-020218,2026-09-18,Damaged item
+ORD-020236,2026-09-23,Not as described
+ORD-020282,2026-09-17,Changed mind
+ORD-020344,2026-09-25,Damaged item
+ORD-020371,2026-09-17,Not as described
+ORD-020385,2026-09-18,Changed mind
+ORD-020402,2026-09-19,Not as described
+ORD-020407,2026-09-23,Damaged item
+ORD-020427,2026-09-20,Wrong item delivered
+ORD-020443,2026-09-30,Not as described
+ORD-020444,2026-09-23,Damaged item
+ORD-020454,2026-09-27,Changed mind
+ORD-020457,2026-09-28,Damaged item
+ORD-020472,2026-09-19,Damaged item
+ORD-020477,2026-09-28,Changed mind
+ORD-020494,2026-09-26,Damaged item
+ORD-020526,2026-09-22,Changed mind
+ORD-020583,2026-09-24,Wrong item delivered
+ORD-020594,2026-09-30,Not as described
+ORD-020622,2026-10-02,Wrong item delivered
+ORD-020638,2026-09-28,Wrong item delivered
+ORD-020651,2026-09-26,Not as described
+ORD-020687,2026-09-28,Changed mind
+ORD-020700,2026-09-21,Wrong item delivered
+ORD-020797,2026-10-03,Damaged item
+ORD-020808,2026-10-04,Not as described
+ORD-020822,2026-10-02,Not as described
+ORD-020835,2026-10-08,Damaged item
+ORD-020850,2026-09-28,Damaged item
+ORD-020863,2026-10-05,Damaged item
+ORD-020908,2026-10-03,Changed mind
+ORD-020916,2026-10-04,Changed mind
+ORD-020932,2026-10-05,Damaged item
+ORD-021037,2026-10-05,Changed mind
+ORD-021066,2026-10-10,Changed mind
+ORD-021109,2026-10-09,Wrong item delivered
+ORD-021132,2026-10-13,Not as described
+ORD-021171,2026-10-11,Damaged item
+ORD-021172,2026-10-06,Damaged item
+ORD-021177,2026-10-16,Not as described
+ORD-021202,2026-10-09,Changed mind
+ORD-021206,2026-10-12,Damaged item
+ORD-021226,2026-10-09,Not as described
+ORD-021261,2026-10-17,Not as described
+ORD-021276,2026-10-12,Changed mind
+ORD-021301,2026-10-12,Changed mind
+ORD-021355,2026-10-15,Not as described
+ORD-021371,2026-10-20,Changed mind
+ORD-021395,2026-10-14,Changed mind
+ORD-021425,2026-10-18,Wrong item delivered
+ORD-021461,2026-10-20,Changed mind
+ORD-021489,2026-10-19,Wrong item delivered
+ORD-021497,2026-10-17,Wrong item delivered
+ORD-021505,2026-10-13,Damaged item
+ORD-021538,2026-10-17,Wrong item delivered
+ORD-021548,2026-10-15,Wrong item delivered
+ORD-021554,2026-10-19,Damaged item
+ORD-021602,2026-10-18,Changed mind
+ORD-021611,2026-10-14,Not as described
+ORD-021616,2026-10-24,Changed mind
+ORD-021641,2026-10-23,Changed mind
+ORD-021675,2026-10-25,Wrong item delivered
+ORD-021714,2026-10-15,Wrong item delivered
+ORD-021734,2026-10-30,Wrong item delivered
+ORD-021760,2026-10-24,Wrong item delivered
+ORD-021767,2026-10-23,Damaged item
+ORD-021781,2026-10-30,Not as described
+ORD-021790,2026-10-18,Changed mind
+ORD-021834,2026-10-22,Not as described
+ORD-021852,2026-10-26,Changed mind
+ORD-021905,2026-11-02,Changed mind
+ORD-021929,2026-10-22,Damaged item
+ORD-021956,2026-10-23,Not as described
+ORD-021959,2026-10-31,Changed mind
+ORD-021979,2026-10-25,Not as described
+ORD-022020,2026-10-31,Not as described
+ORD-022042,2026-10-27,Wrong item delivered
+ORD-022064,2026-11-01,Not as described
+ORD-022098,2026-10-25,Damaged item
+ORD-022112,2026-10-26,Wrong item delivered
+ORD-022128,2026-10-29,Damaged item
+ORD-022137,2026-10-29,Not as described
+ORD-022142,2026-10-30,Wrong item delivered
+ORD-022153,2026-10-30,Not as described
+ORD-022188,2026-10-31,Damaged item
+ORD-022202,2026-10-31,Damaged item
+ORD-022206,2026-10-27,Wrong item delivered
+ORD-022219,2026-11-06,Wrong item delivered
+ORD-022234,2026-10-29,Not as described
+ORD-022263,2026-10-28,Changed mind
+ORD-022312,2026-11-03,Damaged item
+ORD-022323,2026-11-09,Not as described
+ORD-022327,2026-11-10,Not as described
+ORD-022419,2026-11-02,Damaged item
+ORD-022420,2026-11-08,Wrong item delivered
+ORD-022440,2026-11-06,Wrong item delivered
+ORD-022469,2026-11-11,Not as described
+ORD-022472,2026-11-09,Wrong item delivered
+ORD-022475,2026-11-07,Changed mind
+ORD-022479,2026-11-02,Wrong item delivered
+ORD-022493,2026-11-05,Not as described
+ORD-022494,2026-11-10,Not as described
+ORD-022510,2026-11-08,Not as described
+ORD-022513,2026-11-02,Not as described
+ORD-022518,2026-11-11,Not as described
+ORD-022549,2026-11-01,Wrong item delivered
+ORD-022565,2026-11-08,Damaged item
+ORD-022616,2026-11-08,Wrong item delivered
+ORD-022705,2026-11-14,Wrong item delivered
+ORD-022736,2026-11-18,Damaged item
+ORD-022744,2026-11-09,Not as described
+ORD-022804,2026-11-08,Wrong item delivered
+ORD-022821,2026-11-17,Damaged item
+ORD-022830,2026-11-11,Not as described
+ORD-022861,2026-11-16,Damaged item
+ORD-022887,2026-11-16,Damaged item
+ORD-022895,2026-11-11,Changed mind
+ORD-022940,2026-11-15,Changed mind
+ORD-022972,2026-11-13,Not as described
+ORD-022983,2026-11-21,Not as described
+ORD-022995,2026-11-17,Not as described
+ORD-023077,2026-11-24,Changed mind
+ORD-023089,2026-11-16,Not as described
+ORD-023108,2026-11-26,Wrong item delivered
+ORD-023110,2026-11-23,Wrong item delivered
+ORD-023124,2026-11-15,Wrong item delivered
+ORD-023152,2026-11-23,Wrong item delivered
+ORD-023159,2026-11-21,Changed mind
+ORD-023182,2026-11-21,Wrong item delivered
+ORD-023226,2026-11-19,Wrong item delivered
+ORD-023252,2026-11-15,Damaged item
+ORD-023263,2026-11-25,Not as described
+ORD-023268,2026-11-19,Damaged item
+ORD-023275,2026-11-17,Not as described
+ORD-023286,2026-11-20,Changed mind
+ORD-023308,2026-11-22,Changed mind
+ORD-023340,2026-11-21,Changed mind
+ORD-023351,2026-11-28,Wrong item delivered
+ORD-023433,2026-11-30,Not as described
+ORD-023562,2026-11-29,Not as described
+ORD-023592,2026-11-27,Changed mind
+ORD-023608,2026-11-28,Damaged item
+ORD-023620,2026-11-26,Damaged item
+ORD-023645,2026-11-23,Changed mind
+ORD-023646,2026-11-26,Not as described
+ORD-023733,2026-11-27,Changed mind
+ORD-023853,2026-11-28,Not as described
+ORD-023855,2026-11-24,Damaged item
+ORD-023886,2026-11-28,Not as described
+ORD-023893,2026-11-30,Changed mind

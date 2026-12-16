@@ -1,0 +1,28 @@
+product_id,product_name,category,sub_category,list_price,unit_cost
+P001,Smartphone 64GB,Technology,Phones,14999,11432
+P002,Smartphone 128GB,Technology,Phones,22999,17942
+P003,Smartphone Pro 256GB,Technology,Phones,54999,42930
+P004,Wireless Earbuds,Technology,Accessories,2499,1583
+P005,Phone Case,Technology,Accessories,399,241
+P006,Power Bank,Technology,Accessories,1499,914
+P007,USB-C Cable,Technology,Accessories,299,187
+P008,Laptop 14-inch Basic,Technology,Laptops,42999,37968
+P009,Laptop 15-inch Performance,Technology,Laptops,68999,61751
+P010,Tablet 10-inch,Technology,Laptops,21999,19415
+P011,Ergonomic Office Chair,Furniture,Chairs,8999,6569
+P012,Task Chair,Furniture,Chairs,4499,3291
+P013,Gaming Chair,Furniture,Chairs,11999,8769
+P014,Standing Desk,Furniture,Tables,15999,13187
+P015,Conference Table,Furniture,Tables,24999,20179
+P016,Coffee Table,Furniture,Tables,6999,5779
+P017,Bookcase 5-Shelf,Furniture,Bookcases,6499,5078
+P018,Bookcase Compact,Furniture,Bookcases,3499,2852
+P019,A4 Paper Ream,Office Supplies,Paper,349,202
+P020,Notebook Pack,Office Supplies,Paper,599,354
+P021,Sticky Notes Bulk,Office Supplies,Paper,249,146
+P022,Ring Binder Set,Office Supplies,Binders,449,272
+P023,File Folder Pack,Office Supplies,Binders,299,176
+P024,Binding Machine,Office Supplies,Binders,3999,2364
+P025,Filing Cabinet,Office Supplies,Storage,7999,5761
+P026,Storage Box Set,Office Supplies,Storage,899,646
+P027,Desk Organizer,Office Supplies,Storage,699,498

@@ -1,0 +1,4 @@
+segment,customers,orders,sales,profit,margin_pct,orders_per_customer
+Consumer,3896,13798,108810447.0,15180082.0,14.0,3.54
+Corporate,2007,6953,54796022.0,7635041.0,13.9,3.46
+Home Office,1047,3712,28059660.0,3849065.0,13.7,3.55

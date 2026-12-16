@@ -1,0 +1,11 @@
+rank,customer_name,segment,region,orders,sales,profit
+1,Arjun Sharma,Consumer,South,13,349727.0,32004.0
+2,Rahul Chopra,Home Office,West,4,304831.0,11086.0
+3,Priya Pillai,Consumer,West,5,287398.0,44028.0
+4,Siddharth Kulkarni,Consumer,South,14,281816.0,25982.0
+5,Aarav Verma,Consumer,East,12,281290.0,50948.0
+6,Neha Iyer,Corporate,West,9,278114.0,16770.0
+7,Sneha Verma,Consumer,North,13,269259.0,39645.0
+8,Ananya Shah,Corporate,South,11,247461.0,16601.0
+9,Rohan Menon,Consumer,East,23,245472.0,33751.0
+10,Vikram Iyer,Consumer,East,12,231495.0,17552.0
